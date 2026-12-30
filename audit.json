@@ -1,0 +1,288 @@
+{
+  "stagebook": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_6222fdaa3193421e9822ac2d",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-3b7251c6dbe30a81b19c37ac09023e3e08a2dbfe29ae39bdf73e3b92cfb131bb",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "drift": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_7c1b6e1dfcc346efb7425fce",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-84031faf9b12f22c52f8f8366899e73047eb0b4385d2923d2e3c2adc7abe7190",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "glint": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_62ee9586bb1d446eb0635d93",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-455c332af9c3299fec0f3ffea7c88c114d87bdd46c26b947afbb6d19f25eabdc",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "orbit": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_a0f02b9ddbef41e794295aeb",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-7cf3217376d41ddb4ba56c39091f18f3bbfe48962e71bb933550aa8148bf7dc1",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "prism": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_1315ac80e0e14d099e83d81f",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-48eb01f3c12c0cac843655dfbbe7edaec33fafa1e19b9611569b59ee2a31cc97",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "flare": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_847d1036c44644649f22451d",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-9e3d98693ac9e82a3c2a614b1309a5c1713ec8b006dc3abec7765e59d4f1d481",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "crane": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_3ab3f3323c4f4e1085bea737",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-73e5cd62de2fdab80ecdafd82cf5a6bcb1b996b1fd214eb2446fa7b747524789",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "ripple": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_7f0c24842cb84633b6c66211",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-c4b384e38aa1145945851eb0adc96b967d810a4a4b80fddaac0acfcd97baf930",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "dawn": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_349ea55509de4472a2b930bb",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-6586aced68d7de907993b8b2cb826d207ff7c4e7b0d7ee303dcaa327cbbf1dec",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "tide": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_0791e923c1424697b2bec9d5",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-c52872b4e815292f34a184c1f7cdbcef9faf132a358d9e0265a417d74cc5a0d3",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "broad": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_bfd3951ce4664e5b94ded5ff",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-d14f671857b3100e9d159dca417c0459a31874afecbae957860bb0fc1db8f31a",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "partial": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_6495f7101de54250a620f089",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-feec22af7a18f990904de6ed679c34ac7636522f4a6e383988e21b6e0a82842e",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  },
+  "empty": {
+    "verify": {
+      "ok": true,
+      "version": "knolo-receipt-bundle-v1",
+      "type": "openclaw-knolo-query-v1",
+      "receiptId": "qr_4a00f1d1edbb4d79a6dfb97b",
+      "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+      "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09",
+      "principal": "box:reader",
+      "redactedCaller": false,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    "cite": {
+      "version": "knolo-verified-answer-v1",
+      "bundleSha256": "sha256-4c98f27c9ad12e9bcdc601747594b35aeaab8ddbfbf1f16f3abb943b400697f2",
+      "pack": {
+        "byteSha256": "d71ecd4e488c3edeea9757139f0953542976da682ef043b4fd9c23b7dcc29f9e",
+        "stateRoot": "sha256-7684889dcac868cbbbb24b1129b50c5a500ff28dd1ddf960ccef965edba2cc09"
+      }
+    }
+  }
+}
