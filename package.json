@@ -1,0 +1,19 @@
+{
+  "name": "paper-sky-knolo",
+  "version": "1.0.0",
+  "description": "A local benchmark for evidence, quantifiers and the next best spot read",
+  "private": true,
+  "license": "Apache-2.0",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "test": "node test.mjs",
+    "replay": "node replay.mjs"
+  },
+  "devDependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/tools": "0.2.2"
+  }
+}

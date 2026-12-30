@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f5ed">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Paper Sky · A local reasoning lab</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="atlas.js"></script>
+<script defer src="engine.js"></script>
+<script defer src="ui.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" class="defs" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="spark" viewBox="0 0 32 32"><path d="M16 0C17.8 12 20 14.2 32 16C20 17.8 17.8 20 16 32C14.2 20 12 17.8 0 16C12 14.2 14.2 12 16 0Z" fill="currentColor"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="caret" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="reset-ico" viewBox="0 0 24 24"><path d="M4.5 4v6H11M5 10a7.8 7.8 0 1 1 .7 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="page-ico" viewBox="0 0 24 24"><path d="M5 2.5h10l4 4v15H5zm9 0v5h5M9 12h6m-6 4h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="help-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 9c0-4 6-4 6-.5 0 2.5-3 2-3 5M12 16.5v.3" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></symbol>
+</svg>
+<header>
+  <div class="brandline">
+    <svg viewBox="0 0 44 44" aria-hidden="true" class="mark">
+      <g fill="none" stroke="currentColor"><circle cx="22" cy="22" r="16.5" stroke-width="1.45"/>
+        <ellipse cx="22" cy="22" rx="23" ry="7.5" transform="rotate(-34 22 22)" stroke-width="1.3"/></g>
+      <use href="#spark" x="10" y="10" width="24" height="24"/><circle cx="33" cy="10" r="3.2" fill="#df7d43"/>
+    </svg>
+    <span class="brand">Paper Sky</span>
+    <span class="eyebrow strap" data-t="strap">A local reasoning lab</span>
+  </div>
+  <nav aria-label="Resources">
+    <button id="guide" class="quiet"><svg aria-hidden="true"><use href="#help-ico"/></svg><span data-t="guide">How to read</span></button>
+    <button id="records" class="quiet"><svg aria-hidden="true"><use href="#page-ico"/></svg><span data-t="sources">Evidence</span></button>
+    <button id="language" lang="ko">한국어</button>
+  </nav>
+</header>
+<noscript>This exhibit uses local JavaScript. The source plates are readable in SCORES.md without it.</noscript>
+<main>
+  <section class="scene" aria-labelledby="title">
+    <div class="sky">
+      <svg class="engraving" viewBox="0 0 730 292" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+        <defs>
+          <linearGradient id="night" x1="0" y1="0" x2="0.14" y2="1">
+            <stop stop-color="#101e39"/><stop offset=".6" stop-color="#254665"/><stop offset=".91" stop-color="#619292"/><stop offset="1" stop-color="#9ab4a3"/>
+          </linearGradient>
+          <radialGradient id="halo"><stop stop-color="#ffd67a" stop-opacity=".75"/><stop offset="1" stop-color="#f6bc63" stop-opacity="0"/></radialGradient>
+          <linearGradient id="moon" x1=".5" y1="0" x2=".5" y2="1"><stop stop-color="#fff2be"/><stop offset="1" stop-color="#eea84c"/></linearGradient>
+          <linearGradient id="fade"><stop stop-color="#12213b"/><stop offset="1" stop-color="#12213b" stop-opacity="0"/></linearGradient>
+          <linearGradient id="roof"><stop stop-color="#f8c485"/><stop offset=".25" stop-color="#bd7955"/><stop offset=".55" stop-color="#774a47"/><stop offset="1" stop-color="#252c40"/></linearGradient>
+          <pattern id="hatch" width="6" height="6" patternTransform="rotate(36)" patternUnits="userSpaceOnUse"><path d="M1 0V6" stroke="#d9e9d7" opacity=".24"/></pattern>
+          <g id="pine"><path fill="currentColor" d="M0 0l-4.5 13 2-1-5 9 3-1-5 10 4-1-6 10 10-1v6h3v-6l10 1-7-11 5 2-6-11 4 2-6-10 3 2z"/></g>
+        </defs>
+        <path fill="url(#night)" d="M0 0h730v292H0z"/>
+        <g id="dust"></g>
+        <g transform="translate(615,113)">
+          <circle r="118" fill="url(#halo)" opacity=".43"/>
+          <g stroke="#d4e2c8" fill="none" opacity=".32"><circle r="70"/><circle r="98" stroke-dasharray="2 5"/>
+            <circle r="153"/><path d="M-105 0H105M0-107v214" stroke-dasharray="2 6"/></g>
+          <circle r="44" fill="url(#moon)"/>
+          <path d="M-36 24h72M-34 27h68M-29 31h58M-23 35h46M-17 39h34" stroke="#d48f51" opacity=".55"/>
+        </g>
+        <g stroke="#c3ded1" fill="none" opacity=".25"><path d="M-15 280Q188-128 765 43"/>
+          <path d="M16 285Q206-133 779 82" stroke-dasharray="1 6"/><path d="M14 38Q419 348 719-20" stroke-dasharray="3 4"/>
+          <path d="M0 203Q268 85 562 229"/><path d="M405-15Q528 91 509 209"/></g>
+        <g fill="#d3d9be" opacity=".37">
+          <path d="M496 135l58-3 24-4 62 4 68 2-64 1-23 2zM547 143l94-2 37 2-38 1zM361 171l123-4 58 3-107 1z"/>
+          <path d="M639 71l32-1 25-4 34 3v4zM202 151l68-5 63 4-30 2z"/>
+        </g>
+        <path fill="#689699" d="M-5 219L121 176l94 16 37-14 13 1 42-22 47 21 41-5 23-9 52 22 48-14 51 7 58-18 34 6 69-35v160H0z"/>
+        <path fill="#afbeae" d="M196 201l51-18 60-26 38 18-21-5-17-8-6 6-10-1-12 11-13 1-16 8zM585 179l42-18 31 6-22-1-5 3-13-1-9 7z"/>
+        <path fill="#396878" d="M-5 172L71 187 95 174 151 189 165 186 224 214 286 196 332 199 377 175 396 177 411 171 484 209 528 192 553 193 582 186 663 193 730 150V292H0Z"/>
+        <path fill="url(#hatch)" d="M263 222L378 175 396 177 411 171 475 206 446 202 405 184 373 194 351 193 310 226ZM597 206L730 150 680 205Z"/>
+        <path fill="#234458" d="M-5 205l122-32 117 47 124 14 94-15 54-14 112-4 112-34v125H0z"/>
+        <g id="grove"></g>
+        <g transform="translate(552,186)">
+          <!-- A slit dome set into the hill. -->
+          <path d="M-114 59v-25l26-12 49 9V0h80v49L-3 63z" fill="#1a3043"/>
+          <path d="M-47 9h94v37h-94z" fill="#162539"/>
+          <path d="M-47 9h21v41h-21z" fill="#c18158"/>
+          <path d="M-26 9H7v41h-33z" fill="#684a45"/>
+          <path d="M-47 10h94v6h-94z" fill="#192c3c" opacity=".65"/>
+          <path d="M-38 33V23a3.5 3.5 0 0 1 7 0v10M-14 33V23a3.5 3.5 0 0 1 7 0v10M13 33V23a3.5 3.5 0 0 1 7 0v10" fill="#fdd18a"/>
+          <path d="M-45 0A45 45 0 0 1 45 0Z" fill="url(#roof)" stroke="#132137" stroke-width="1.2"/>
+          <path d="M-46-1Q-42-43 0-45Q-28-40-30-1M-10-1Q-8-42 0-45Q12-39 15-1M0-45Q33-37 34-1" stroke="#332e3b" fill="none" opacity=".8"/>
+          <path d="M-6-45Q15-38 17 0h15Q28-34 3-45Z" fill="#101f32"/>
+          <path d="M-11-43Q14-39 16 0M-4-45Q24-39 32-3" fill="none" stroke="#f6ac67" stroke-width="1.6"/>
+          <g transform="translate(15,-27) rotate(-44)"><path d="M0-7h48V8H0z" fill="#132138"/><path d="M8-6h38V-3H8z" fill="#eebc7e"/><path d="M16-8h5v18h-5zM44-10h7v21h-7z" fill="#212636"/><path d="M50-9v19" stroke="#cc9261" stroke-width="2"/></g>
+          <path d="M-49-2h98V9h-98z" fill="#0e1e34"/><path d="M-49 2h96" stroke="#d49868" stroke-width="1.4"/>
+          <path d="M-124 34l35-15 41 8v6l-41-9-35 15z" fill="#132336"/>
+          <path d="M-109 43v-6h4v6m4 0v-6h4v6m5 0v-6h4v6m6 0v-6h4v6" fill="#fdc579"/>
+        </g>
+        <path fill="#102136" d="M0 237l131-20 127 37 94 3 102-31 128-5 92 7 56-28v92H0z"/>
+        <path fill="#0c192b" d="M0 213l120 9 111 34 129 14 98-25 94 7 178-44v84H0z"/>
+        <g id="wood"></g>
+        <path fill="url(#fade)" d="M0 0h160v292H0z"/>
+        <g id="active-stars"></g>
+      </svg>
+      <div class="scrub">
+        <button id="backFrame"><svg class="back" aria-hidden="true"><use href="#arr"/></svg></button>
+        <span id="frame"></span>
+        <button id="nextFrame"><svg aria-hidden="true"><use href="#arr"/></svg></button>
+      </div>
+    </div>
+    <div class="caption">
+      <div class="eyebrow" id="plate"></div>
+      <h1 id="title"></h1>
+      <p id="question"></p>
+      <div class="plate-nav">
+        <button class="ring" id="back"><svg class="back" aria-hidden="true"><use href="#arr"/></svg></button>
+        <button class="ring" id="next"><svg aria-hidden="true"><use href="#arr"/></svg></button>
+        <label class="chooser"><span data-t="pick">Choose a plate</span><svg aria-hidden="true"><use href="#caret"/></svg><select id="choose"></select></label>
+      </div>
+    </div>
+  </section>
+  <div class="intro">
+    <p data-t="intro">Stars sharing a channel must light together in every frame. Each missing cell may be dark or lit.</p>
+    <div class="budget"><svg aria-hidden="true"><use href="#spark"/></svg><span id="budget"></span></div>
+  </div>
+  <div class="bench">
+    <section class="panel board" aria-labelledby="read-title">
+      <div class="panel-top"><h2 id="read-title" data-t="obs">Observations</h2>
+        <button id="reset" class="quiet"><svg aria-hidden="true"><use href="#reset-ico"/></svg><span data-t="reset">Reset</span></button>
+      </div>
+      <div class="data-wrap"><table id="grid"><caption class="sr" data-t="grid">Observed states by star and frame</caption><thead></thead><tbody></tbody></table></div>
+      <div class="legend"><span><i class="dark"></i><span data-t="dark">Dark</span></span>
+        <span><svg aria-hidden="true"><use href="#spark"/></svg><span data-t="lit">Lit</span></span>
+        <span><i class="myst">?</i><span data-t="unknown">Missing</span></span>
+        <span><i class="read"></i><span data-t="optimal">Best next</span></span></div>
+      <p class="hint" id="hint"></p>
+    </section>
+    <section class="panel costs" aria-labelledby="cost-title">
+      <div class="panel-top"><h2 id="cost-title" data-t="costTitle">Channel costs</h2><span id="verdict"></span></div>
+      <div class="choices" id="costs"></div>
+      <p id="why"></p>
+      <div class="mono group-head"><span data-t="groups">Groups · frame histories</span><span id="example"></span></div>
+      <div id="groups"></div>
+    </section>
+  </div>
+  <section class="planner" aria-labelledby="plan-title">
+    <div class="plan-head"><h2 id="plan-title" data-t="plan">What to read next</h2>
+      <div class="switch"><button id="decide" data-t="decide">Decide fit</button><button id="reserve" data-t="reserve">Reserve groups</button></div>
+    </div>
+    <div class="plan-content">
+      <div><p id="recommend"></p><p id="detail"></p></div>
+      <div id="branches"></div>
+    </div>
+  </section>
+  <details class="proof">
+    <summary><span data-t="math">See the reasoning</span><svg aria-hidden="true"><use href="#caret"/></svg></summary>
+    <div id="proof"></div>
+  </details>
+  <p class="sr" id="live" aria-live="polite" aria-atomic="true"></p>
+</main>
+<footer><span class="foot-brand"><svg aria-hidden="true"><use href="#spark"/></svg>Paper Sky</span><span data-t="credit">Original synthetic data · Built with AI · Apache-2.0</span>
+  <button class="quiet" id="records2"><span data-t="knolo">Knolo receipts</span><svg aria-hidden="true"><use href="#arr"/></svg></button>
+</footer>
+<dialog id="drawer" aria-labelledby="dialog-title">
+  <div class="panel-top"><h2 id="dialog-title"></h2><button id="close" class="ring" autofocus>×</button></div>
+  <div id="body"></div>
+</dialog>
+</body>
+</html>
